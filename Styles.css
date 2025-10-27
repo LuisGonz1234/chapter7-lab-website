@@ -1,0 +1,63 @@
+/*
+Author: Luis Gonzalez
+Date: 10/26/25
+*/
+
+/ /* Reset and base styles */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background: linear-gradient(to right, #000428, #004e92);
+	color: white;
+}
+
+/* Layout Grid */
+main.grid {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 1rem;
+	padding: 1rem;
+}
+
+header, nav, footer {
+	text-align: center;
+	padding: 1rem;
+	background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Shadows and opacity */
+figure img {
+	width: 100%;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+	opacity: 0.95;
+}
+
+/* Navigation */
+nav a {
+	margin: 0 1rem;
+	color: #fff;
+	text-decoration: none;
+}
+
+	nav a:hover {
+		text-decoration: underline;
+	}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	main.grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media print {
+	body {
+		background: white;
+		color: black;
+	}
+}
